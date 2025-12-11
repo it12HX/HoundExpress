@@ -1,0 +1,5 @@
+com.sabueso.core.config.CoreAutoConfiguration
+com.sabueso.core.config.WebClientConfig
+com.sabueso.core.config.FetcherAutoConfiguration
+
+
